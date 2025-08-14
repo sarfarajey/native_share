@@ -1,0 +1,18 @@
+<template>
+  <lightning-card title="Share Record" icon-name="standard:share">
+    <div class="slds-p-around_medium">
+      <template if:true={isShareAvailable}>
+        <lightning-button
+          label="Share this Record"
+          variant="brand"
+          icon-name="utility:share"
+          onclick={handleShareClick}>
+        </lightning-button>
+      </template>
+
+      <template if:false={isShareAvailable}>
+        <p>Web Share is not available in this browser. To share, please copy the URL from the address bar.</p>
+      </template>
+    </div>
+  </lightning-card>
+</template>
